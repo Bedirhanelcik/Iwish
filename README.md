@@ -23,6 +23,10 @@ Create lists for birthdays, weddings, holidays or everyday shopping. Save produc
 
 </div>
 
+### Watch the 19-second promo
+
+https://github.com/user-attachments/assets/e1d38218-65d7-4967-bcbd-5797c5d3443e
+
 ---
 
 ## The story
