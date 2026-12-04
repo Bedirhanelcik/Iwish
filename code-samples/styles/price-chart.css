@@ -1,0 +1,17 @@
+/* Animated price-history card on the landing page (see components/PriceChartCard.tsx).
+   The whole sequence restarts by remounting the elements on every cycle. */
+.iw-chart-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: iw-draw 1.9s cubic-bezier(0.33, 1, 0.68, 1) forwards; }
+.iw-chart-area { opacity: 0; animation: iw-fade-in 1.2s ease-out 0.7s forwards; }
+.iw-chart-badge { opacity: 0; transform: scale(0.6); animation: iw-badge-pop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1) 1.85s forwards; }
+.iw-chart-endpulse { opacity: 0; transform-box: fill-box; transform-origin: center; animation: iw-pulse 2.2s ease-out 1.9s infinite; }
+.iw-chart-sweep { background: linear-gradient(100deg, transparent, rgba(167, 243, 208, 0.12), transparent); animation: iw-sweep 1.9s ease-out forwards; }
+
+@keyframes iw-draw { to { stroke-dashoffset: 0; } }
+@keyframes iw-fade-in { to { opacity: 1; } }
+@keyframes iw-badge-pop { to { opacity: 1; transform: scale(1); } }
+@keyframes iw-sweep { from { transform: translateX(0); } to { transform: translateX(400%); } }
+@keyframes iw-pulse { 0% { transform: scale(0.6); opacity: 0.6; } 100% { transform: scale(2.2); opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .iw-chart-line, .iw-chart-area, .iw-chart-badge, .iw-chart-endpulse, .iw-chart-sweep { animation: none !important; opacity: 1; stroke-dashoffset: 0; transform: none; }
+}
