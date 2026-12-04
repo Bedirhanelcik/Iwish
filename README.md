@@ -8,7 +8,7 @@
 
 Create lists for birthdays, weddings, holidays or everyday shopping. Save products from any website, share them with the people you love, let friends reserve gifts in secret, and get a notification the moment something you want gets cheaper.
 
-[**Live demo**](https://iwish-orpin.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/bedirhanelcik/) &nbsp;·&nbsp; [GitHub](https://github.com/Bedirhanelcik) &nbsp;·&nbsp; [Contact](#contact)
+[**Live demo**](https://iwishapp.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/bedirhanelcik/) &nbsp;·&nbsp; [GitHub](https://github.com/Bedirhanelcik) &nbsp;·&nbsp; [Contact](#contact)
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-149ECA?style=flat-square&logo=react&logoColor=white)
@@ -25,7 +25,7 @@ Create lists for birthdays, weddings, holidays or everyday shopping. Save produc
 
 ### Watch the 19-second promo
 
-https://github.com/user-attachments/assets/e1d38218-65d7-4967-bcbd-5797c5d3443e
+https://github.com/user-attachments/assets/19d24493-0ceb-41bd-9c63-686293b54731
 
 ---
 
